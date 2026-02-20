@@ -1,0 +1,197 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #FAD2CF;
+        }
+
+        .navbar {
+            top: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 70px;
+            background: rgb(242, 166, 166);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 34px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: black;
+            font-size: 16px;
+        }
+
+        .nav-links a:hover {
+            color: #FEEFC3;
+        }
+
+        .btn {
+            padding: 8px 18px;
+            border: none;
+            background: #FEEFC3;
+            border-radius: 6px;
+            cursor: pointer;
+
+        }
+
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 90px 90px;
+            gap: 70px;
+            position: relative;
+        }
+
+        .hero-text {
+            max-width: 520px;
+            position: relative;
+
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 18px;
+            color: #FEEFC3;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 28px;
+            color: #FEEFC3;
+        }
+
+        .hero img {
+            width: 320px;
+            border-radius: 22px;
+            position: relative;
+        }
+
+        .divider {
+            height: 1px;
+            margin: 20px 90px;
+        }
+
+        section {
+            background: rgb(117, 66, 75);
+            margin: 70px;
+            padding: 90px 80px;
+            border-radius: 34px;
+
+        }
+
+        h2 {
+            text-align: center;
+            color: #FEEFC3;
+            font-size: 38px;
+            margin-bottom: 60px;
+        }
+
+        .skills-grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .skill {
+            padding: 18px 40px;
+            border-radius: 16px;
+            border: 1px solid;
+            border-color: #FEEFC3;
+            transition: 0.3s;
+            background: #FAD2CF;
+
+        }
+
+        .skill:hover {
+            background: #FEEFC3;
+            transform: translateY(-6px);
+        }
+
+        .projects-grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 32px;
+        }
+
+        .project {
+            width: 260px;
+            background: #FAD2CF;
+            padding: 38px;
+            border-radius: 20px;
+            border-top: 7px solid #FEEFC3;
+        }
+
+        .project:hover {
+            transform: translateY(-12px);
+        }
+
+        /* contact */
+        form {
+            max-width: 420px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        input,
+        textarea {
+            padding: 14px;
+            border-radius: 8px;
+            border: none;
+
+        }
+
+        footer {
+            text-align: center;
+            padding: 50px;
+            color: brown;
+        }
+
+        /* responsivness */
+        @media(max-width:900px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding: 80px 30px;
+            }
+
+            .navbar {
+                flex-wrap: wrap;
+                gap: 16px;
+                padding: 18px 30px;
+            }
+
+            section {
+                margin: 25px;
+                padding: 70px 30px;
+            }
+
+            .divider {
+                margin: 20px 30px;
+            }
+        }
+    
