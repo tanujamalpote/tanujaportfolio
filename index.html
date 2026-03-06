@@ -14,7 +14,7 @@
         <nav>
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
-                <li><a href="#skills">skills</a></li>
+                <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -23,16 +23,26 @@
     </header>
     <section class="hero" id="home">
         <div class="hero-text">
-            <h1>Hi,I am Tanuja</h1>
-            <p>I am learning Web Development and building modern responsive website using HTML and CSS. i love creating
+            <span class="eyebrow">Frontend Developer Portfolio</span>
+            <h1>Hi, I am Tanuja</h1>
+            <p>I am learning web development and building modern responsive websites using HTML and CSS. I love creating
                 clean layouts that look professional.</p>
-            <a href="#" class="btn">Download cv</a>
+            <div class="hero-actions">
+                <a href="#" class="btn">Download CV</a>
+                <a href="#projects" class="btn btn-ghost">View Work</a>
+            </div>
+            <div class="highlight-row">
+                <span class="highlight-pill">Responsive UI</span>
+                <span class="highlight-pill">Clean Layouts</span>
+                <span class="highlight-pill">Modern CSS</span>
+            </div>
         </div>
         <img src="tanujaa.jpeg" alt="profile">
     </section>
     <div class="divider"></div>
     <section id="skills">
         <h2>My Skills</h2>
+        <p class="section-intro">Core technologies I use to build polished and user-friendly web interfaces.</p>
         <div class="skills-grid">
             <div class="skill">HTML</div>
             <div class="skill">CSS</div>
@@ -42,25 +52,36 @@
         </div>
     </section>
     <section id="projects">
-        <h2>My projects</h2>
+        <h2>My Projects</h2>
+        <p class="section-intro">A few practice projects focused on modern styling and clean structure.</p>
         <div class="projects-grid">
-            <div class="project">portfolio website</div>
-            <div class="project">Landing page</div>
-            <div class="project">Mini web app</div>
+            <article class="project">
+                <h3>Portfolio Website</h3>
+                <p>Personal website with responsive layout, section navigation, and polished UI details.</p>
+            </article>
+            <article class="project">
+                <h3>Landing Page</h3>
+                <p>Single-page product-style landing design with clear hierarchy and call-to-action flow.</p>
+            </article>
+            <article class="project">
+                <h3>Mini Web App</h3>
+                <p>Small interface project emphasizing clean components and user-friendly interactions.</p>
+            </article>
         </div>
     </section>
 
     <section id="contact">
-        <h2>Contact me</h2>
+        <h2>Contact Me</h2>
+        <p class="section-intro">Have a project idea or collaboration in mind? Send a message.</p>
         <form>
 
-            <input type="text" placeholder="your name">
+            <input type="text" placeholder="Your name">
 
-            <input type="email" placeholder="your email">
+            <input type="email" placeholder="Your email">
 
             <textarea rows="4" placeholder="Leave a msg...."></textarea>
 
-            <a href="#" class="btn">Send message</a>
+            <button type="submit" class="btn">Send Message</button>
         </form>
 
     </section>
